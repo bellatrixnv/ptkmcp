@@ -1,5 +1,7 @@
 # MCP for PTK format
 
+[![Security Scan](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/accelon/ptkmcp.json)](https://mcpampel.com/repo/accelon/ptkmcp)
+
 ## prerequsite
     bun
 
